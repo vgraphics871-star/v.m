@@ -6,4 +6,3 @@ export const services = [
   { id: "event", title: "Event and Campaign Branding", items: ["Event graphics","Campaign materials","Event branding","Promotional communication materials"] },
   { id: "consult", title: "Creative Consultancy", items: ["Creative direction","Branding guidance","Visual communication solutions"] },
 ];
-export const associatedBrand = { name: "Visionary Coatings", note: "An associated brand with its own identity. A dedicated website may follow in future." };
